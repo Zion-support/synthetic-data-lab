@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synthetic Data Lab · Générer des tickets fictifs | Zion Tech Group</title>
+<meta name="description" content="Testez une première réponse cinq minutes en avance, pile à l’échéance ou cinq minutes en retard. Les mêmes paramètres produisent les mêmes cas, sans données client.">
+<link rel="canonical" href="https://ziontechgroup.com/synthetic-data-lab/fr/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/synthetic-data-lab/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/synthetic-data-lab/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/synthetic-data-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/synthetic-data-lab/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/synthetic-data-lab/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/synthetic-data-lab/">
+<link rel="stylesheet" href="../tool.css"><script defer src="../tool.js"></script>
+</head><body>
+<a class="skip" href="#tickets">Accéder à l’outil</a>
+<header><a href="https://ziontechgroup.com/fr/">Zion Tech Group</a><nav aria-label="Français"><a href="https://ziontechgroup.com/synthetic-data-lab/" hreflang="en" lang="en">English</a> <a href="https://ziontechgroup.com/synthetic-data-lab/pt/" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="https://ziontechgroup.com/synthetic-data-lab/es/" hreflang="es" lang="es">Español</a> <a href="https://ziontechgroup.com/synthetic-data-lab/fr/" hreflang="fr" lang="fr" aria-current="page">Français</a> <a href="https://ziontechgroup.com/synthetic-data-lab/de/" hreflang="de" lang="de">Deutsch</a></nav></header>
+<main id="demo">
+<p class="kicker">Centre d’assistance / Synthetic Data Lab</p>
+<h1>Générer des tickets fictifs</h1><p>Testez une première réponse cinq minutes en avance, pile à l’échéance ou cinq minutes en retard. Les mêmes paramètres produisent les mêmes cas, sans données client.</p>
+<form method="dialog" id="tickets" autocomplete="off" tabindex="-1">
+<noscript>Activez JavaScript pour utiliser cet outil.</noscript>
+<div class="fields">
+<label>Nombre de tickets (1 à 100)<input type="number" min="1" max="100" value="6" required id="count"></label>
+<label>Délai de première réponse en minutes (5 à 1 440)<input type="number" min="5" max="1440" value="30" required id="target"></label>
+</div><p class="note">Utilisez les valeurs proposées ou saisissez les vôtres. Les modifications restent dans cet onglet. Changer de langue rétablit l’exemple.</p>
+<button type="submit">Générer les tickets</button>
+<section id="output" hidden>
+<p id="summary" role="status" tabindex="-1"></p>
+<div class="grid" tabindex="0" role="region" aria-labelledby="summary"><table aria-labelledby="summary">
+<thead><tr><th scope="col">Ticket</th><th scope="col">Délai (min)</th><th scope="col">Réponse (min)</th><th scope="col">Résultat</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<a id="download" download="zion-test-fr.csv">Télécharger le CSV</a>
+<p>Testez la première ligne dans le suivi des SLA. Saisissez le délai et le temps de réponse et vérifiez que les résultats concordent. Le fichier contient uniquement des exemples fictifs pour vous exercer.</p><a href="https://ziontechgroup.com/agent-sla-monitor/fr/">Vérifier les délais du SLA</a>
+</section></form>
+<h2>Étudier un projet de jeu de données</h2>
+<form method="dialog" id="dataset" autocomplete="off">
+<label>Décrivez une situation fictive. Le texte reste dans cet onglet. Les mots-clés servent à suggérer des points de contrôle.<input type="text" maxlength="500" pattern=".*\S.*" id="p" required value="Partager un échantillon d’entraînement du modèle avec un partenaire"></label>
+<button type="submit">Proposer des vérifications</button>
+<p class="note">Évitez les noms et les données personnelles. Cet exercice ne certifie ni la confidentialité ni la fidélité des données.</p>
+<div id="o" class="result" role="status" tabindex="-1"></div></form>
+<h2>Outils associés</h2>
+<nav class="tools" aria-label="Outils associés"><a href="https://ziontechgroup.com/agent-sla-monitor/fr/">Vérifier les délais du SLA</a>
+<a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/fr/">Trier les demandes</a>
+<a href="https://ziontechgroup.com/incident-comms-writer/fr/">Rédiger un point sur un incident</a></nav>
+<nav><a href="https://ziontechgroup.com/fr/discovery/#dq">Discovery gratuit en ligne</a> <a href="https://ziontechgroup.com/fr/apps-network/">Catalogue des applications</a></nav>
+<details><summary>Autres applications Zion</summary><nav><a href="https://ziontechgroup.com/zion-ai-prompt-forge/">Zion AI Prompt Forge</a> <a href="https://ziontechgroup.com/zion-ai-rfp-responder/">Zion AI RFP Responder</a> <a href="https://ziontechgroup.com/zion-ai-accessibility-auditor/">Zion AI Accessibility Auditor</a> <a href="https://ziontechgroup.com/llm-cost-calculator/">LLM Cost Calculator</a> <a href="https://ziontechgroup.com/data-contract-validator/">Data Contract Validator</a> <a href="https://ziontechgroup.com/ai-red-team-playbook/">AI Red Team Playbook</a> <a href="https://ziontechgroup.com/finops-alert-triage/">Finops Alert Triage</a> <a href="https://ziontechgroup.com/mcp-server-scaffold/">MCP Server Scaffold</a> <a href="https://ziontechgroup.com/ai-vendor-comparison/">AI Vendor Comparison</a> <a href="https://ziontechgroup.com/synthetic-data-studio/">Synthetic Data Studio</a></nav></details>
+</main>
+<footer><a href="https://ziontechgroup.com/fr/">Zion Tech Group</a> <a href="https://github.com/Zion-support/synthetic-data-lab">Code source</a></footer>
+<script id="words" type="application/json">["Générer des tickets fictifs", "Testez une première réponse cinq minutes en avance, pile à l’échéance ou cinq minutes en retard. Les mêmes paramètres produisent les mêmes cas, sans données client.", "Nombre de tickets (1 à 100)", "Délai de première réponse en minutes (5 à 1 440)", "Générer les tickets", "Ticket", "Délai (min)", "Réponse (min)", "Résultat", "En avance", "À temps", "En retard", "Télécharger le CSV", "Testez la première ligne dans le suivi des SLA. Saisissez le délai et le temps de réponse et vérifiez que les résultats concordent. Le fichier contient uniquement des exemples fictifs pour vous exercer.", "Étudier un projet de jeu de données", "Décrivez une situation fictive. Le texte reste dans cet onglet. Les mots-clés servent à suggérer des points de contrôle.", "Partager un échantillon d’entraînement du modèle avec un partenaire", "Proposer des vérifications", "Les données de santé peuvent nécessiter un examen spécifique. Demandez au responsable ce qui est utilisable et par qui.", "Choisissez comment évaluer le modèle entraîné sur les exemples à l’aide d’un jeu de données indépendant.", "Confirmez qui peut recevoir les données, comment les utiliser et quand supprimer les copies.", "Consignez l’origine des exemples et vérifiez le résultat avec les futurs utilisateurs avant tout partage.", "Évitez les noms et les données personnelles. Cet exercice ne certifie ni la confidentialité ni la fidélité des données.", "Tickets affichés", "Points à vérifier"]</script>
+</body></html>

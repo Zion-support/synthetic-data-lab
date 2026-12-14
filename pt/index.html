@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synthetic Data Lab · Gerar chamados fictícios | Zion Tech Group</title>
+<meta name="description" content="Teste uma primeira resposta cinco minutos antes do prazo, no limite ou cinco minutos depois. Os mesmos parâmetros geram os mesmos casos, sem usar dados de clientes.">
+<link rel="canonical" href="https://ziontechgroup.com/synthetic-data-lab/pt/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/synthetic-data-lab/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/synthetic-data-lab/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/synthetic-data-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/synthetic-data-lab/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/synthetic-data-lab/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/synthetic-data-lab/">
+<link rel="stylesheet" href="../tool.css"><script defer src="../tool.js"></script>
+</head><body>
+<a class="skip" href="#tickets">Ir para a ferramenta</a>
+<header><a href="https://ziontechgroup.com/pt/">Zion Tech Group</a><nav aria-label="Português"><a href="https://ziontechgroup.com/synthetic-data-lab/" hreflang="en" lang="en">English</a> <a href="https://ziontechgroup.com/synthetic-data-lab/pt/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a> <a href="https://ziontechgroup.com/synthetic-data-lab/es/" hreflang="es" lang="es">Español</a> <a href="https://ziontechgroup.com/synthetic-data-lab/fr/" hreflang="fr" lang="fr">Français</a> <a href="https://ziontechgroup.com/synthetic-data-lab/de/" hreflang="de" lang="de">Deutsch</a></nav></header>
+<main id="demo">
+<p class="kicker">Central de atendimento / Synthetic Data Lab</p>
+<h1>Gerar chamados fictícios</h1><p>Teste uma primeira resposta cinco minutos antes do prazo, no limite ou cinco minutos depois. Os mesmos parâmetros geram os mesmos casos, sem usar dados de clientes.</p>
+<form method="dialog" id="tickets" autocomplete="off" tabindex="-1">
+<noscript>Ative o JavaScript para usar a ferramenta.</noscript>
+<div class="fields">
+<label>Quantidade de chamados (1 a 100)<input type="number" min="1" max="100" value="6" required id="count"></label>
+<label>Prazo da primeira resposta em minutos (5 a 1.440)<input type="number" min="5" max="1440" value="30" required id="target"></label>
+</div><p class="note">Use os valores do exemplo ou substitua pelos seus. As alterações ficam nesta aba. Trocar de idioma restaura o exemplo.</p>
+<button type="submit">Gerar chamados</button>
+<section id="output" hidden>
+<p id="summary" role="status" tabindex="-1"></p>
+<div class="grid" tabindex="0" role="region" aria-labelledby="summary"><table aria-labelledby="summary">
+<thead><tr><th scope="col">Chamado</th><th scope="col">Prazo (min)</th><th scope="col">Resposta (min)</th><th scope="col">Resultado</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<a id="download" download="zion-test-pt.csv">Baixar CSV</a>
+<p>Teste a primeira linha no monitor de SLA. Digite o prazo e o tempo de resposta e confira se o resultado coincide. O arquivo contém apenas exemplos fictícios para treino.</p><a href="https://ziontechgroup.com/agent-sla-monitor/pt/">Conferir prazos de SLA</a>
+</section></form>
+<h2>Revisar uma ideia de conjunto de dados</h2>
+<form method="dialog" id="dataset" autocomplete="off">
+<label>Descreva uma situação fictícia. O texto fica nesta aba. A ferramenta identifica palavras-chave e sugere pontos para revisão humana.<input type="text" maxlength="500" pattern=".*\S.*" id="p" required value="Compartilhar uma amostra de treino de um modelo com um parceiro"></label>
+<button type="submit">Sugerir verificações</button>
+<p class="note">Evite nomes e dados pessoais. Este exercício não certifica privacidade nem fidelidade dos dados.</p>
+<div id="o" class="result" role="status" tabindex="-1"></div></form>
+<h2>Ferramentas relacionadas</h2>
+<nav class="tools" aria-label="Ferramentas relacionadas"><a href="https://ziontechgroup.com/agent-sla-monitor/pt/">Conferir prazos de SLA</a>
+<a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/pt/">Triagem de chamados</a>
+<a href="https://ziontechgroup.com/incident-comms-writer/pt/">Redigir um comunicado de incidente</a></nav>
+<nav><a href="https://ziontechgroup.com/pt/discovery/#dq">Discovery online gratuito</a> <a href="https://ziontechgroup.com/pt/apps-network/">Catálogo de apps</a></nav>
+<details><summary>Outros apps da Zion</summary><nav><a href="https://ziontechgroup.com/zion-ai-prompt-forge/">Zion AI Prompt Forge</a> <a href="https://ziontechgroup.com/zion-ai-rfp-responder/">Zion AI RFP Responder</a> <a href="https://ziontechgroup.com/zion-ai-accessibility-auditor/">Zion AI Accessibility Auditor</a> <a href="https://ziontechgroup.com/llm-cost-calculator/">LLM Cost Calculator</a> <a href="https://ziontechgroup.com/data-contract-validator/">Data Contract Validator</a> <a href="https://ziontechgroup.com/ai-red-team-playbook/">AI Red Team Playbook</a> <a href="https://ziontechgroup.com/finops-alert-triage/">Finops Alert Triage</a> <a href="https://ziontechgroup.com/mcp-server-scaffold/">MCP Server Scaffold</a> <a href="https://ziontechgroup.com/ai-vendor-comparison/">AI Vendor Comparison</a> <a href="https://ziontechgroup.com/synthetic-data-studio/">Synthetic Data Studio</a></nav></details>
+</main>
+<footer><a href="https://ziontechgroup.com/pt/">Zion Tech Group</a> <a href="https://github.com/Zion-support/synthetic-data-lab">Código-fonte</a></footer>
+<script id="words" type="application/json">["Gerar chamados fictícios", "Teste uma primeira resposta cinco minutos antes do prazo, no limite ou cinco minutos depois. Os mesmos parâmetros geram os mesmos casos, sem usar dados de clientes.", "Quantidade de chamados (1 a 100)", "Prazo da primeira resposta em minutos (5 a 1.440)", "Gerar chamados", "Chamado", "Prazo (min)", "Resposta (min)", "Resultado", "Antecipada", "No limite", "Atrasada", "Baixar CSV", "Teste a primeira linha no monitor de SLA. Digite o prazo e o tempo de resposta e confira se o resultado coincide. O arquivo contém apenas exemplos fictícios para treino.", "Revisar uma ideia de conjunto de dados", "Descreva uma situação fictícia. O texto fica nesta aba. A ferramenta identifica palavras-chave e sugere pontos para revisão humana.", "Compartilhar uma amostra de treino de um modelo com um parceiro", "Sugerir verificações", "Dados de saúde podem exigir uma revisão específica. Confirme com o responsável o que pode ser usado e quem pode ter acesso.", "Defina como avaliar o modelo treinado com exemplos usando um conjunto de avaliação independente.", "Confirme quem pode receber os dados, como pode usá-los e quando deve apagar as cópias.", "Registre a origem dos exemplos e confira o resultado com quem vai usá-lo antes de compartilhar.", "Evite nomes e dados pessoais. Este exercício não certifica privacidade nem fidelidade dos dados.", "Chamados exibidos", "Pontos para revisar"]</script>
+</body></html>
